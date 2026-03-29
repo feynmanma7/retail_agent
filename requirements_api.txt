@@ -1,0 +1,4 @@
+# 理财待办系统 API 依赖
+flask>=3.0.0
+flask-cors>=4.0.0
+ollama>=0.1.0
